@@ -1,0 +1,42 @@
+@MyMicroservice_HostAddress = http://localhost:5216
+
+
+GET {{MyMicroservice_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+GET {{MyMicroservice_HostAddress}}/api/Products/
+Accept: application/json
+
+###
+GET {{MyMicroservice_HostAddress}}/api/Products/5
+Accept: application/json
+
+
+
+###
+POST {{MyMicroservice_HostAddress}}/api/Products/
+Accept: application/json 
+Content-Type: application/json
+
+{
+  "name": "Makaronia",
+  "price": "120",
+  "description": "Food"
+  }
+
+###
+PUT {{MyMicroservice_HostAddress}}/api/Products/7
+Accept: application/json 
+Content-Type: application/json
+
+{
+  "id": 7,
+  "name": "Makaronia",
+  "price": "125",
+  "description": "Food"
+  }
+
+###
+DELETE {{MyMicroservice_HostAddress}}/api/Products/4
+Accept: application/json 
